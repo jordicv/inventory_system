@@ -1,0 +1,15 @@
+# Flask y extensiones
+Flask==3.0.0
+Werkzeug==3.0.1
+
+# Firebase
+firebase-admin==6.2.0
+
+# Mercado Pago SDK
+mercadopago==2.2.1
+
+# Utilidades
+python-dotenv==1.0.0
+
+# Produccion
+gunicorn==21.2.0
